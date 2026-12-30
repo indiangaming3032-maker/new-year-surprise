@@ -1,0 +1,520 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pragya Diii | New Year 2027</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box}
+
+body{
+ margin:0;
+ background:#01030a;
+ color:#00eaff;
+ font-family:Consolas,monospace;
+ overflow-x:hidden;
+}
+
+header{
+ text-align:center;
+ padding:20px 8px;
+ border-bottom:1px solid #00eaff55;
+ background:#020713;
+}
+
+header h2{
+ margin:0;
+ color:#00eaff;
+ letter-spacing:3px;
+ text-shadow:0 0 15px #00eaff;
+ font-size:20px;
+}
+
+header p{
+ font-size:11px;
+ color:#9bbbc9;
+ letter-spacing:2px;
+}
+
+.main{
+ max-width:1100px;
+ margin:auto;
+ padding:20px;
+ display:grid;
+ grid-template-columns:1.2fr 1fr;
+ gap:20px;
+ align-items:center;
+}
+
+.earth-box{
+ position:relative;
+ min-height:430px;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+}
+
+#earth{
+ width:100%;
+ height:430px;
+}
+
+.orbit{
+ position:absolute;
+ width:85%;
+ height:130px;
+ border:1px solid #00eaff66;
+ border-radius:50%;
+ transform:rotate(-25deg);
+ pointer-events:none;
+}
+
+.panel{
+ border:1px solid #00eaff77;
+ background:#04101b;
+ padding:20px;
+ box-shadow:0 0 20px #00eaff22;
+ border-radius:12px;
+}
+
+.panel h3{color:#00eaff;margin-top:0}
+.status{color:#70ffb0;font-size:12px}
+
+.terminal{
+ background:#000;
+ padding:12px;
+ height:145px;
+ overflow:hidden;
+ color:#00ff8c;
+ font-size:11px;
+ border:1px solid #00ff8c55;
+ line-height:1.7;
+ margin-top:12px;
+}
+
+button{
+ background:#00eaff;
+ color:#001018;
+ border:0;
+ padding:14px 20px;
+ font-weight:bold;
+ letter-spacing:1px;
+ cursor:pointer;
+ border-radius:7px;
+ margin-top:15px;
+}
+
+.center{text-align:center}
+
+footer{
+ text-align:center;
+ color:#58717d;
+ padding:18px;
+ font-size:11px;
+}
+
+/* SURPRISE BACKGROUND */
+
+#surprise{
+ display:none;
+ position:fixed;
+ inset:0;
+ z-index:10;
+ overflow-y:auto;
+ text-align:center;
+ padding:35px 16px;
+ background:#12051d;
+}
+
+#surprise::before{
+ content:"";
+ position:fixed;
+ inset:0;
+ background:
+ linear-gradient(rgba(15,0,25,.78),rgba(15,0,25,.86)),
+ url("pragya.jpg") center/cover no-repeat;
+ filter:blur(2px);
+ transform:scale(1.04);
+ z-index:-1;
+}
+
+/* NEW YEAR HEADING */
+
+.newyear-title{
+ color:#ffcaed;
+ font-family:'Playfair Display',serif;
+ font-size:clamp(30px,7vw,55px);
+ letter-spacing:2px;
+ text-shadow:0 0 15px #ff00c8,0 0 35px #ff69b4;
+ margin:10px auto 25px;
+}
+
+/* PHOTO FRAME */
+
+.photo-frame{
+ width:min(320px,85%);
+ margin:0 auto;
+ padding:9px;
+ border:2px solid #ff9de5;
+ border-radius:22px;
+ background:rgba(255,255,255,.10);
+ box-shadow:0 0 18px #ff00c8,0 0 45px #ff69b4;
+}
+
+.photo-frame img{
+ width:100%;
+ height:360px;
+ object-fit:contain;
+ border-radius:15px;
+ display:block;
+ background:#180a20;
+}
+
+/* CURSIVE NAME */
+
+.fav-didu{
+ font-family:'Great Vibes',cursive;
+ font-size:clamp(48px,10vw,75px);
+ font-weight:normal;
+ color:#ffc4ec;
+ margin:22px auto 12px;
+ text-shadow:
+ 0 0 8px #ff69b4,
+ 0 0 20px #ff00c8,
+ 0 0 35px #ff69b4;
+}
+
+.message{
+ max-width:650px;
+ margin:20px auto;
+ font-family:'Playfair Display',serif;
+ font-size:19px;
+ line-height:1.9;
+ color:#ffe3f6;
+}
+
+.songline{
+ max-width:650px;
+ margin:25px auto;
+ color:#ffd3f1;
+ font-family:'Playfair Display',serif;
+ font-size:20px;
+ font-style:italic;
+ line-height:1.9;
+}
+
+.glow{
+ color:#ff9de5;
+ text-shadow:0 0 15px #ff00c8;
+ font-family:'Playfair Display',serif;
+}
+
+.heart{
+ font-size:27px;
+ margin:15px;
+}
+
+@media(max-width:750px){
+ .main{grid-template-columns:1fr;padding:12px}
+ .earth-box{min-height:330px}
+ #earth{height:330px}
+ .photo-frame img{height:320px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <h2>🌐 JAITISH CYBER SYSTEM 🌐</h2>
+ <p>NEW YEAR SPECIAL // PRAGYA DIII EDITION</p>
+</header>
+
+<div class="main">
+
+ <div class="earth-box">
+  <div class="orbit"></div>
+  <canvas id="earth"></canvas>
+ </div>
+
+ <div class="panel">
+  <h3>◈ CYBER SYSTEM STATUS</h3>
+
+  <p class="status">● EARTH CONNECTION ACTIVE</p>
+  <p class="status">● SATELLITE ORBIT STABLE</p>
+  <p class="status">● NEW YEAR SURPRISE READY</p>
+
+  <div class="terminal" id="terminal">
+   > Initializing cyber system...<br>
+   > Connecting to Earth network...<br>
+   > Searching for a special person...<br>
+   > Person found: PRAGYA DIII<br>
+   > Preparing New Year surprise...<br>
+   > Status: READY
+  </div>
+
+  <div class="center">
+   <h3>✨ A SPECIAL NEW YEAR MESSAGE ✨</h3>
+   <p style="color:#c5eaff;font-size:13px">
+    A little surprise for someone who makes life more beautiful.
+   </p>
+   <button id="openBtn">🌷 OPEN YOUR SURPRISE 🦋</button>
+  </div>
+ </div>
+
+</div>
+
+<footer>
+ JAITISH CYBER EARTH SYSTEM // MADE WITH ❤️ BY JAITISH
+</footer>
+
+<!-- SURPRISE SCREEN -->
+
+<div id="surprise">
+
+ <h1 class="newyear-title">
+  HAPPY NEW YEAR, DIDU! ✨
+ </h1>
+
+ <!-- PRAGYA PHOTO -->
+
+ <div class="photo-frame">
+  <img src="pragya.jpg" alt="Pragya Diii">
+ </div>
+
+ <!-- CURSIVE TEXT BELOW PHOTO -->
+
+ <div class="fav-didu">
+  My Favourite Didu 🦋
+ </div>
+
+ <div class="heart">💗 ✨ 💗</div>
+
+ <div class="message">
+  Dear Pragya Diii,<br>
+  May this New Year bring endless happiness,
+  beautiful memories, peaceful moments
+  and countless reasons to smile.
+ </div>
+
+ <div class="songline">
+  "May your voice keep touching hearts,
+  your dreams find their melody,
+  and every new day bring you
+  a beautiful reason to sing." 🎶
+ </div>
+
+ <h2 class="glow">KEEP SHINING, KEEP SINGING! 🎤</h2>
+
+ <div class="message">
+  May 2027 be your most beautiful chapter yet.
+  Keep spreading magic through your voice
+  and happiness through your presence.
+ </div>
+
+ <div style="font-size:30px;margin:25px">
+  🌍 🎵 🌹 ✨
+ </div>
+
+ <h2 class="glow">WITH LOVE, FROM JAITISH ❤️</h2>
+
+ <p style="color:#ffb7ed;font-family:Georgia,serif">
+  A little New Year surprise for a special Diii.
+ </p>
+
+ <button onclick="document.getElementById('surprise').style.display='none'">
+  CLOSE SURPRISE
+ </button>
+
+</div>
+
+<!-- 3D EARTH -->
+
+<script type="module">
+import * as THREE from
+'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
+
+const canvas=document.getElementById("earth");
+const scene=new THREE.Scene();
+
+const camera=new THREE.PerspectiveCamera(
+ 45,canvas.clientWidth/canvas.clientHeight,0.1,100
+);
+camera.position.z=3.3;
+
+const renderer=new THREE.WebGLRenderer({
+ canvas,antialias:true,alpha:true
+});
+
+renderer.setPixelRatio(Math.min(window.devicePixelRatio,2));
+
+function resize(){
+ const w=canvas.clientWidth;
+ const h=canvas.clientHeight;
+ renderer.setSize(w,h,false);
+ camera.aspect=w/h;
+ camera.updateProjectionMatrix();
+}
+
+resize();
+window.addEventListener("resize",resize);
+
+scene.add(new THREE.AmbientLight(0xffffff,2));
+
+const light=new THREE.PointLight(0x55ccff,35);
+light.position.set(4,3,5);
+scene.add(light);
+
+const earth=new THREE.Mesh(
+ new THREE.SphereGeometry(1,64,64),
+ new THREE.MeshPhongMaterial({
+  color:0x2277bb,
+  shininess:20,
+  specular:0x3388ff
+ })
+);
+
+scene.add(earth);
+
+new THREE.TextureLoader().load(
+ 'https://threejs.org/examples/textures/planets/earth_atmos_2048.jpg',
+ texture=>{
+  earth.material.map=texture;
+  earth.material.color.set(0xffffff);
+  earth.material.needsUpdate=true;
+ }
+);
+
+const atmosphere=new THREE.Mesh(
+ new THREE.SphereGeometry(1.06,64,64),
+ new THREE.MeshBasicMaterial({
+  color:0x00aaff,
+  transparent:true,
+  opacity:0.13,
+  side:THREE.BackSide
+ })
+);
+scene.add(atmosphere);
+
+const starPositions=[];
+
+for(let i=0;i<1800;i++){
+ starPositions.push(
+  (Math.random()-.5)*12,
+  (Math.random()-.5)*12,
+  (Math.random()-.5)*8
+ );
+}
+
+const starsGeometry=new THREE.BufferGeometry();
+
+starsGeometry.setAttribute(
+ 'position',
+ new THREE.Float32BufferAttribute(starPositions,3)
+);
+
+const stars=new THREE.Points(
+ starsGeometry,
+ new THREE.PointsMaterial({
+  color:0x8deaff,
+  size:0.012
+ })
+);
+
+scene.add(stars);
+
+const ring=new THREE.Mesh(
+ new THREE.TorusGeometry(1.45,0.006,8,120),
+ new THREE.MeshBasicMaterial({color:0x00d9ff})
+);
+
+ring.rotation.x=1.15;
+ring.rotation.y=.35;
+scene.add(ring);
+
+/* SATELLITE */
+
+const satellite=new THREE.Group();
+
+const body=new THREE.Mesh(
+ new THREE.BoxGeometry(.10,.10,.16),
+ new THREE.MeshBasicMaterial({color:0xffffff})
+);
+
+satellite.add(body);
+
+const wingMat=new THREE.MeshBasicMaterial({color:0x00cfff});
+
+const wing1=new THREE.Mesh(
+ new THREE.BoxGeometry(.32,.08,.02),
+ wingMat
+);
+
+wing1.position.x=.22;
+satellite.add(wing1);
+
+const wing2=wing1.clone();
+wing2.position.x=-.22;
+satellite.add(wing2);
+
+scene.add(satellite);
+
+/* ANIMATION */
+
+function animate(){
+ requestAnimationFrame(animate);
+
+ earth.rotation.y+=0.0025;
+ atmosphere.rotation.y+=0.002;
+ stars.rotation.y+=0.00015;
+ ring.rotation.z+=0.001;
+
+ const t=Date.now()*0.0005;
+
+ satellite.position.set(
+  Math.cos(t)*1.5,
+  Math.sin(t)*.55,
+  Math.sin(t)*.8
+ );
+
+ satellite.lookAt(0,0,0);
+
+ renderer.render(scene,camera);
+}
+
+animate();
+</script>
+
+<!-- BUTTON AND TERMINAL -->
+
+<script>
+document.getElementById("openBtn").addEventListener("click",()=>{
+ document.getElementById("surprise").style.display="block";
+});
+
+const logs=[
+ "> PRAGYA DIII detected...",
+ "> Sending happiness packets...",
+ "> Loading musical memories...",
+ "> Preparing 2027 celebrations...",
+ "> System ready. Stay awesome!"
+];
+
+let i=0;
+
+setInterval(()=>{
+ const terminal=document.getElementById("terminal");
+ terminal.innerHTML+="<br>"+logs[i%logs.length];
+ terminal.scrollTop=terminal.scrollHeight;
+ i++;
+},3500);
+</script>
+
+</body>
+</html>
